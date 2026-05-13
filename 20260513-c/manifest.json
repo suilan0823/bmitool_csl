@@ -1,0 +1,19 @@
+{
+  "name": "BMI 計算器",
+  "short_name": "BMI",
+  "description": "使用 Ionic 介面的 BMI 計算與紀錄 Progressive Web App",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f8",
+  "theme_color": "#3880ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
